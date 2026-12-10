@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:20:34Z",
-  "total": 97,
+  "generatedAt": "2026-12-10T03:00:10Z",
+  "total": 98,
   "stations": [
     {
       "id": "agentrouter.org",
@@ -10,7 +10,7 @@
       "summary": "AgentRouter 是一条速度很快的公益 API 线路，目前可用 Claude Opus 4.8 和 GPT-5.6 Sol。首次注册可领 175 美元新人额度",
       "category": "API 中转",
       "registrationStatus": "open",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao",
         "dengdeng",
@@ -60,7 +60,7 @@
         "拉取模型列表可能失败。取不到就从站点的模型列表里复制原始字符串手填，大小写和连字符别自己改。",
         "每日签到需要重新登录一次，可领 25 额度。"
       ],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -107,7 +107,7 @@
         "实测可用。",
         "正常使用有机会获得平台赠送 $500 额度。"
       ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -164,7 +164,7 @@
       "notes": [
         "当前开放中，注册赠送200刀，所有模型价格0.00001/1M，令牌分组请选择 free；grok 为自建号池且已下架生图模型，gpt 为自建号池加其他 key 且不支持生图，claude 为 gpt 模型映射，ds4 为 zen 测试用不建议使用。"
       ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -210,7 +210,7 @@
       "notes": [
         "登录送35硬币，大概可以用150次，有 DeepSeek。"
       ],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -253,7 +253,7 @@
       "notes": [
         "来源页面标记为暂停或失效，仍以本次连通性检测为准"
       ],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -293,7 +293,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -330,45 +330,7 @@
       "notes": [
         "实测 opus 5.5 可用。"
       ],
-      "checkedAt": "2026-12-09T11:20:13Z",
-      "healthStatus": "available"
-    },
-    {
-      "id": "supxh.xin",
-      "name": "肖恩AI",
-      "domain": "free.supxh.xin",
-      "url": "https://free.supxh.xin/",
-      "summary": "新人注册立得 5000 点免费额度，每日签到再领 1000~3000 点，免费用 Claude Opus 4.5 / Sonnet 4.5、Gemini 3.1 Pro 等大模型，按「额度/次」扣的公益免费线路。",
-      "category": "API 中转",
-      "registrationStatus": "open",
-      "updatedAt": "2026-12-05",
-      "sourceIds": [
-        "baipiao",
-        "gongyijihe"
-      ],
-      "recommended": true,
-      "tags": [
-        "免费api",
-        "claude",
-        "gemini",
-        "deepseek",
-        "每日签到",
-        "强推"
-      ],
-      "models": [
-        "Claude",
-        "Gemini",
-        "DeepSeek"
-      ],
-      "benefits": [
-        "新人注册立得 5000 点免费额度，每日签到再领 1000~3000 点，免费用 Claude Opus 4.5 / Sonnet 4.5、Gemini 3.1 Pro 等大模型，按「额度/次」扣的公益免费线路",
-        "免费大模型 API，注册即送 7000 额度，邀请码注册双方各得 2000 ，支持签到"
-      ],
-      "requirements": [],
-      "notes": [
-        "来源页面状态：expired"
-      ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:49Z",
       "healthStatus": "available"
     },
     {
@@ -404,7 +366,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -443,7 +405,7 @@
         "每分钟最多 10 次请求"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -483,7 +445,7 @@
         "不算纯公益站，倍率看算力价格，目前最高0.1倍"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:37Z",
       "healthStatus": "available"
     },
     {
@@ -523,7 +485,43 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
+      "healthStatus": "available"
+    },
+    {
+      "id": "supxh.xin",
+      "name": "肖恩AI",
+      "domain": "free.supxh.xin",
+      "url": "https://free.supxh.xin/",
+      "summary": "新人注册立得 5000 点免费额度，每日签到再领 1000~3000 点，免费用 Claude Opus 4.5 / Sonnet 4.5、Gemini 3.1 Pro 等大模型，按「额度/次」扣的公益免费线路。",
+      "category": "API 中转",
+      "registrationStatus": "open",
+      "updatedAt": "2026-12-05",
+      "sourceIds": [
+        "baipiao",
+        "gongyijihe"
+      ],
+      "recommended": true,
+      "tags": [
+        "免费api",
+        "claude",
+        "gemini",
+        "deepseek",
+        "每日签到",
+        "强推"
+      ],
+      "models": [
+        "Claude",
+        "Gemini",
+        "DeepSeek"
+      ],
+      "benefits": [
+        "新人注册立得 5000 点免费额度，每日签到再领 1000~3000 点，免费用 Claude Opus 4.5 / Sonnet 4.5、Gemini 3.1 Pro 等大模型，按「额度/次」扣的公益免费线路",
+        "免费大模型 API，注册即送 7000 额度，邀请码注册双方各得 2000 ，支持签到"
+      ],
+      "requirements": [],
+      "notes": [],
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -561,7 +559,7 @@
         "爽到爆，不过不支持并发"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "responding"
     },
     {
@@ -597,7 +595,7 @@
       "notes": [
         "注册送10刀，邀请1个人送10刀，每天签到送2刀；可用 Claude、GPT、OpenAI、Anthropic 和 gpt-image-2 生图，QQ讨论群：1040758372。"
       ],
-      "checkedAt": "2026-12-09T11:20:09Z",
+      "checkedAt": "2026-12-10T02:59:44Z",
       "healthStatus": "available"
     },
     {
@@ -629,7 +627,7 @@
       "notes": [
         "BlazeAPI 免费计划每天1000次请求，每分钟20次，支持 SSE 流式；模型包含 Kimi K2.5、MiniMax、DeepSeek R1、Gemma4、Grok、Qwen3.5/Qwen3.6 等，部分模型支持 vision、image gen、tools。"
       ],
-      "checkedAt": "2026-12-09T11:20:04Z",
+      "checkedAt": "2026-12-10T02:59:39Z",
       "healthStatus": "available"
     },
     {
@@ -661,7 +659,7 @@
       "notes": [
         "【0526新增】每周送70刀额度，有 Claude，签到奖励比较多，注意需要绑定手机。"
       ],
-      "checkedAt": "2026-12-09T11:20:04Z",
+      "checkedAt": "2026-12-10T02:59:40Z",
       "healthStatus": "available"
     },
     {
@@ -691,7 +689,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -723,7 +721,7 @@
       "notes": [
         "ModelScope 官方模型社区，支持筛选 API-Inference 模型，可用于开源模型体验和免费推理调用。"
       ],
-      "checkedAt": "2026-12-09T11:20:06Z",
+      "checkedAt": "2026-12-10T02:59:40Z",
       "healthStatus": "available"
     },
     {
@@ -753,7 +751,7 @@
         "不算纯公益站，有充值入口介意勿入"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:13Z",
+      "checkedAt": "2026-12-10T02:59:48Z",
       "healthStatus": "available"
     },
     {
@@ -782,7 +780,7 @@
       "notes": [
         "NVIDIA 官方 API Catalog / NIM 入口，开发者可用于模型体验、原型测试和 API 调用。"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:38Z",
       "healthStatus": "available"
     },
     {
@@ -812,7 +810,7 @@
       "notes": [
         "OpenRouter 免费模型集合，支持模型 ID 的 :free 变体，也可以使用 openrouter/free 路由。"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:38Z",
       "healthStatus": "available"
     },
     {
@@ -841,7 +839,7 @@
       "notes": [
         "OpenCode 的 Zen 免费模型通道，可通过 Zen API 查看可用模型，适合编码代理临时测试。"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:38Z",
       "healthStatus": "available"
     },
     {
@@ -866,7 +864,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:13Z",
+      "checkedAt": "2026-12-10T02:59:49Z",
       "healthStatus": "available"
     },
     {
@@ -916,7 +914,7 @@
         "模型清单经常变，以定价页为准"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -969,7 +967,7 @@
         "赠金只能用于允许赠金的分组，不能提现、不能转赠"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -1021,7 +1019,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:39Z",
       "healthStatus": "available"
     },
     {
@@ -1068,7 +1066,7 @@
         "签到按 7 天循环，第 1 天金额最高"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -1119,7 +1117,54 @@
         "部分模型走按次计费（fixed / request 计价），不是 token 计费"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
+      "healthStatus": "available"
+    },
+    {
+      "id": "hyxware.com",
+      "name": "HyxAPI",
+      "domain": "hyxware.com",
+      "url": "https://hyxware.com/",
+      "summary": "走邀请奖励的 new-api 中转站，注册签到先给 2.5 元额度，OpenAI / Anthropic / Gemini 三套协议都能接，主流模型基本齐。眼下要注意的是站方 2026-10-26 公告：10 月 27 日 00:00 起阶段性暂停新用户注册和邀请奖励，恢复看资源评估，没有固定期限——想注册得赶在这个点之前。",
+      "category": "API 中转",
+      "registrationStatus": "unknown",
+      "updatedAt": "2026-11-21",
+      "sourceIds": [
+        "baipiao"
+      ],
+      "recommended": false,
+      "tags": [
+        "免费api",
+        "openai兼容",
+        "anthropic协议",
+        "gemini协议",
+        "每日签到",
+        "邀请奖励",
+        "linux do 登录",
+        "gpt",
+        "claude",
+        "gemini",
+        "站方明确：公益中转、赠送调用、二次分发同样受用户守则约束，别把 key 外传",
+        "签到与邀请奖励按单一真实用户发放，多账号套取会被一并处理"
+      ],
+      "models": [
+        "Claude",
+        "GPT",
+        "Gemini"
+      ],
+      "benefits": [
+        "走邀请奖励的 new-api 中转站，注册签到先给 2.5 元额度，OpenAI / Anthropic / Gemini 三套协议都能接，主流模型基本齐"
+      ],
+      "requirements": [
+        "站方明确：公益中转、赠送调用、二次分发同样受用户守则约束",
+        "别把 key 外传",
+        "签到与邀请奖励按单一真实用户发放",
+        "多账号套取会被一并处理",
+        "站方明确：公益中转、赠送调用、二次分发同样受用户守则约束，别把 key 外传",
+        "签到与邀请奖励按单一真实用户发放，多账号套取会被一并处理"
+      ],
+      "notes": [],
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -1130,7 +1175,7 @@
       "summary": "api3.kscsnkli.site 是「异常芙芙」搭的 New API 网关，靠活动分组给白嫖党发福利——活动GPT 分组倍率 0（GPT 全免费），活动GPT2 近乎免费，另有 0.05x 的活动分组挂着 GPT 与 Claude 一票大模型。注册要邮箱验证加 Turnstile，还得绑 QQ 群，规则管得比较严。",
       "category": "API 中转",
       "registrationStatus": "open",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -1164,7 +1209,7 @@
         "禁止频繁发探针 / 画醍醐 / 测智商，违规直接封号"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -1219,7 +1264,7 @@
         "支持 claude code / gemini / 图像"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -1261,52 +1306,7 @@
       "notes": [
         "无限额度，有很多国模。"
       ],
-      "checkedAt": "2026-12-09T11:19:57Z",
-      "healthStatus": "available"
-    },
-    {
-      "id": "livelove.dev",
-      "name": "LiveLove AI",
-      "domain": "livelove.dev",
-      "url": "https://livelove.dev/",
-      "summary": "一个把「解锁条件」摆在明面上的公益站：注册送 1 块，想用可能要的东西——反重力户池、低价 kiro 全模型——分组价低到 0.05，但签到得先拉 5 个人或者充够门槛才开。名头是\"每一次，都有 AI 陪你聊\"，实际上是个专供 Antigravity 与 Claude 系的分组站。",
-      "category": "API 中转",
-      "registrationStatus": "open",
-      "updatedAt": "2026-11-02",
-      "sourceIds": [
-        "baipiao"
-      ],
-      "recommended": false,
-      "tags": [
-        "免费api",
-        "anthropic协议",
-        "openai兼容",
-        "claude",
-        "antigravity",
-        "kiro",
-        "超低倍率",
-        "注册送额度",
-        "邀请解锁",
-        "by LiveLove AI",
-        "Antigravity 分组只能按站内示例配置，不兼容 Chat Completions / Responses / Claude Code / Codex 客户端",
-        "每日签到须先邀请满 5 人或累计充值兑换达到门槛才开启"
-      ],
-      "models": [
-        "Claude Code",
-        "Claude",
-        "Codex"
-      ],
-      "benefits": [
-        "一个把「解锁条件」摆在明面上的公益站：注册送 1 块，想用可能要的东西——反重力户池、低价 kiro 全模型——分组价低到 0.05，但签到得先拉 5 个人或者充够门槛才开"
-      ],
-      "requirements": [
-        "antigravity 分组只能按站内示例配置",
-        "不兼容 chat completions / responses / claude code / codex 客户端",
-        "每日签到须先邀请满 5 人或累计充值兑换达到门槛才开启",
-        "Antigravity 分组只能按站内示例配置，不兼容 Chat Completions / Responses / Claude Code / Codex 客户端"
-      ],
-      "notes": [],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -1351,7 +1351,7 @@
         "必须走邀请链接注册，否则没有余额"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -1362,7 +1362,7 @@
       "summary": "模型多到挑花眼的公益免费 API 站，自家「银狮」币制、10 银狮兑 1 刀。注册到手 200 银狮，签到还随机爆送（我一发签到就进账 1324 银狮）。一把 key 拉出来一百多个模型——grok 4 全家桶、DeepSeek-v4、Qwen3.5、GLM5.1、Kimi、MiniMax、小米 MiMo、Llama4 全在，OpenAI 兼容直接接客户端。",
       "category": "API 中转",
       "registrationStatus": "open",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -1391,7 +1391,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -1433,7 +1433,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -1471,7 +1471,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -1510,7 +1510,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -1547,7 +1547,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -1587,7 +1587,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -1623,7 +1623,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -1659,7 +1659,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -1670,7 +1670,7 @@
       "summary": "ChatAnywhere公益站脱胎自 GitHub 上 38.7k star 的老牌仓库 GPT_API_free——不用在站上注册账号密码，拿自己的 GitHub 账号做一次 OAuth 授权，就能领到一份长期有效的免费 Key，跑 GPT、Claude、DeepSeek、Gemini 等一众主流模型。免费档按模型分了次数，够日常写代码、跑脚本用。",
       "category": "API 中转",
       "registrationStatus": "unknown",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -1695,7 +1695,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -1735,7 +1735,7 @@
       "notes": [
         "注册80刀，签到40刀，目前只有 image2、GLM5.1、gork4.2。"
       ],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -1772,7 +1772,44 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
+      "healthStatus": "available"
+    },
+    {
+      "id": "jmjmc.icu",
+      "name": "Furry-API 公益站",
+      "domain": "api.jmjmc.icu",
+      "url": "https://api.jmjmc.icu/",
+      "summary": "api.jmjmc.icu 是个兽圈调性的 New API 中转站，注册直接送 200 元额度、每天签到再送 10 元，支持邮箱和 GitHub 两种注册。模型六十多个，deepseek-v4.1-flash-1017、Qwen、GLM、GPT 一档都有，闲聊写码够用。站长明令禁止用 DeepSeek 破甲，违规封号。",
+      "category": "API 中转",
+      "registrationStatus": "open",
+      "updatedAt": "2026-12-09",
+      "sourceIds": [
+        "baipiao"
+      ],
+      "recommended": false,
+      "tags": [
+        "免费api",
+        "deepseek",
+        "qwen",
+        "glm",
+        "注册送额度",
+        "签到"
+      ],
+      "models": [
+        "GPT",
+        "DeepSeek",
+        "Qwen",
+        "GLM"
+      ],
+      "benefits": [
+        "api.jmjmc.icu 是个兽圈调性的 New API 中转站，注册直接送 200 元额度、每天签到再送 10 元，支持邮箱和 GitHub 两种注册"
+      ],
+      "requirements": [],
+      "notes": [
+        "来源页面状态：expired"
+      ],
+      "checkedAt": "2026-12-10T02:59:38Z",
       "healthStatus": "available"
     },
     {
@@ -1809,7 +1846,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -1845,7 +1882,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:37Z",
       "healthStatus": "available"
     },
     {
@@ -1886,7 +1923,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:38Z",
       "healthStatus": "available"
     },
     {
@@ -1923,7 +1960,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -1934,7 +1971,7 @@
       "summary": "注册立得 $50 免费额度、每日签到再领 $25、邀好友双方各得 $50 的公益 Claude Code 线路：拿到 key 填进 Claude Code 就直接白嫖 Claude（Opus 4 / Sonnet 4），主站直连之外另给一条大陆优化的后端线路。",
       "category": "API 中转",
       "registrationStatus": "open",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao",
         "lujin"
@@ -1961,42 +1998,7 @@
         "我没注册成功，具体的不太清楚"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
-      "healthStatus": "available"
-    },
-    {
-      "id": "jmjmc.icu",
-      "name": "Furry-API 公益站",
-      "domain": "api.jmjmc.icu",
-      "url": "https://api.jmjmc.icu/",
-      "summary": "api.jmjmc.icu 是个兽圈调性的 New API 中转站，注册直接送 200 元额度、每天签到再送 10 元，支持邮箱和 GitHub 两种注册。模型六十多个，deepseek-v4.1-flash-1017、Qwen、GLM、GPT 一档都有，闲聊写码够用。站长明令禁止用 DeepSeek 破甲，违规封号。",
-      "category": "API 中转",
-      "registrationStatus": "open",
-      "updatedAt": "2026-12-08",
-      "sourceIds": [
-        "baipiao"
-      ],
-      "recommended": false,
-      "tags": [
-        "免费api",
-        "deepseek",
-        "qwen",
-        "glm",
-        "注册送额度",
-        "签到"
-      ],
-      "models": [
-        "GPT",
-        "DeepSeek",
-        "Qwen",
-        "GLM"
-      ],
-      "benefits": [
-        "api.jmjmc.icu 是个兽圈调性的 New API 中转站，注册直接送 200 元额度、每天签到再送 10 元，支持邮箱和 GitHub 两种注册"
-      ],
-      "requirements": [],
-      "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -2032,7 +2034,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -2070,7 +2072,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -2105,7 +2107,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -2141,8 +2143,8 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
-      "healthStatus": "available"
+      "checkedAt": "2026-12-10T02:59:32Z",
+      "healthStatus": "responding"
     },
     {
       "id": "manliao.cyou",
@@ -2180,7 +2182,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -2214,7 +2216,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -2248,7 +2250,44 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-09T11:20:03Z",
+      "checkedAt": "2026-12-10T02:59:38Z",
+      "healthStatus": "available"
+    },
+    {
+      "id": "chuyel.top",
+      "name": "初叶 Furry API",
+      "domain": "ai.chuyel.top",
+      "url": "https://ai.chuyel.top/",
+      "summary": "按「次」计费的公益免费 API 站——不按 token 烧，签到一次就够调五十到两百次，还能生图。带点二次元 / furry 调性的小站，门槛低、回血快，OpenAI 兼容直连。",
+      "category": "生图",
+      "registrationStatus": "open",
+      "updatedAt": "2026-11-21",
+      "sourceIds": [
+        "baipiao",
+        "dengdeng"
+      ],
+      "recommended": false,
+      "tags": [
+        "免费api",
+        "按次计费",
+        "生图",
+        "每日签到",
+        "二次元",
+        "试用额度",
+        "签到"
+      ],
+      "models": [],
+      "benefits": [
+        "按「次」计费的公益免费 API 站——不按 token 烧，签到一次就够调五十到两百次，还能生图",
+        "小叶币"
+      ],
+      "requirements": [
+        "30天未发言的成员有概率被移除；遇到模型不可用、无法登录或站点打不开，优先联系管理员。站长说明以后不会收费，最多只会关站。"
+      ],
+      "notes": [
+        "站点不算传统公益站，小叶币只可通过注册、签到、不定时群内兑换码或找群主获取；部分模型可能有速率限制或不可用，模型列表建议用 OpenAI 协议接口自行获取。"
+      ],
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -2283,7 +2322,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -2320,7 +2359,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -2354,7 +2393,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -2388,7 +2427,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -2427,7 +2466,7 @@
         "仅收 qq/gmail/outlook 邮箱"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -2462,7 +2501,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "responding"
     },
     {
@@ -2494,7 +2533,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "responding"
     },
     {
@@ -2527,7 +2566,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -2559,7 +2598,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -2570,7 +2609,7 @@
       "summary": "openminds.one 是主攻 Codex（GPT）的公益站，走 Sub2API 面板。每天可以领一笔免费额度把余额补满（今日额度 $200，北京时间 0 点刷新），日常多用还会白送 Astra 余额，越用越攒、不清零。接口 OpenAI 兼容，主打 gpt-6-astra 和 gpt-6.1-sol。",
       "category": "API 中转",
       "registrationStatus": "unknown",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -2591,7 +2630,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -2624,7 +2663,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:33Z",
       "healthStatus": "available"
     },
     {
@@ -2656,7 +2695,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -2689,7 +2728,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -2700,7 +2739,7 @@
       "summary": "星驰API公益站提供GPT接口额度，先在官网注册账户，再到Telegram福利机器人按提示操作，可领取1000刀站内额度。领取走TG机器人，具体GPT型号、额度到账及使用规则以账户实际显示为准。",
       "category": "API 中转",
       "registrationStatus": "unknown",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -2721,7 +2760,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -2753,7 +2792,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -2786,7 +2825,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -2817,7 +2856,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:01Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -2848,7 +2887,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -2879,7 +2918,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -2911,7 +2950,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -2942,7 +2981,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -2974,7 +3013,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -3008,7 +3047,7 @@
         "已经领取到了50刀。",
         "试用额度找群主领50刀；GPT 当前倍率0.065，截图中包含 plus 满血号池、GPT Image 2、CC-Kiro、CC-反重力 opus4.6，以及暂不可用的 CC-Google Vertex 渠道。"
       ],
-      "checkedAt": "2026-12-09T11:20:06Z",
+      "checkedAt": "2026-12-10T02:59:40Z",
       "healthStatus": "available"
     },
     {
@@ -3038,7 +3077,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:59Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -3068,7 +3107,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:35Z",
       "healthStatus": "available"
     },
     {
@@ -3097,7 +3136,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:02Z",
+      "checkedAt": "2026-12-10T02:59:41Z",
       "healthStatus": "available"
     },
     {
@@ -3126,7 +3165,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -3155,7 +3194,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:57Z",
+      "checkedAt": "2026-12-10T02:59:32Z",
       "healthStatus": "available"
     },
     {
@@ -3184,7 +3223,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:00Z",
+      "checkedAt": "2026-12-10T02:59:36Z",
       "healthStatus": "available"
     },
     {
@@ -3214,7 +3253,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -3245,7 +3284,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:58Z",
+      "checkedAt": "2026-12-10T02:59:34Z",
       "healthStatus": "available"
     },
     {
@@ -3273,7 +3312,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:56Z",
+      "checkedAt": "2026-12-10T02:59:31Z",
       "healthStatus": "available"
     },
     {
@@ -3284,7 +3323,7 @@
       "summary": "DSH API 的 DeepSeek V4.1 Flash 邀请福利：好友注册后建 API 密钥，至少成功调用 1 次且累计用量达到 100 Token，系统审核通过即到账。每笔奖励有效 168 小时，适用于三个指定分组。",
       "category": "API 中转",
       "registrationStatus": "unknown",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "sourceIds": [
         "baipiao"
       ],
@@ -3300,7 +3339,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:19:55Z",
+      "checkedAt": "2026-12-10T02:59:30Z",
       "healthStatus": "available"
     },
     {
@@ -3331,7 +3370,7 @@
       "notes": [
         "NexaHub AI 免费订阅额度为每日30刀、总计120刀；充值比例1:15，Codex 余额计费分组0.8倍，免费订阅分组1倍。"
       ],
-      "checkedAt": "2026-12-09T11:20:07Z",
+      "checkedAt": "2026-12-10T02:59:42Z",
       "healthStatus": "available"
     },
     {
@@ -3360,7 +3399,7 @@
       "notes": [
         "注册送2刀，找群主再拿2刀，特价分组0.06；综合相当于60刀。"
       ],
-      "checkedAt": "2026-12-09T11:20:11Z",
+      "checkedAt": "2026-12-10T02:59:48Z",
       "healthStatus": "available"
     },
     {
@@ -3387,7 +3426,7 @@
       "notes": [
         "来源页面标记为暂停或失效，仍以本次连通性检测为准"
       ],
-      "checkedAt": "2026-12-09T11:20:14Z",
+      "checkedAt": "2026-12-10T02:59:49Z",
       "healthStatus": "available"
     },
     {
@@ -3415,7 +3454,7 @@
       "notes": [
         "这个登录送4刀，但是倍率是0.001，等于4000刀。"
       ],
-      "checkedAt": "2026-12-09T11:20:11Z",
+      "checkedAt": "2026-12-10T02:59:48Z",
       "healthStatus": "available"
     },
     {
@@ -3442,7 +3481,7 @@
       "notes": [
         "注册250刀，模型质量可能比较低。"
       ],
-      "checkedAt": "2026-12-09T11:20:07Z",
+      "checkedAt": "2026-12-10T02:59:41Z",
       "healthStatus": "available"
     },
     {
@@ -3467,7 +3506,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:13Z",
+      "checkedAt": "2026-12-10T02:59:49Z",
       "healthStatus": "available"
     },
     {
@@ -3494,7 +3533,7 @@
         "服务器爆炸"
       ],
       "notes": [],
-      "checkedAt": "2026-12-09T11:20:14Z",
+      "checkedAt": "2026-12-10T02:59:50Z",
       "healthStatus": "available"
     }
   ]
