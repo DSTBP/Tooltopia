@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T05:49:09.663497+00:00",
-  "count": 97,
+  "generatedAt": "2026-12-19T12:51:57.843036+00:00",
+  "count": 96,
   "conferences": [
     {
       "acronym": "STOC",
@@ -26,9 +26,9 @@
     },
     {
       "acronym": "CRYPTO",
-      "year": 2026,
+      "year": 2027,
       "name": "International Cryptology Conference",
-      "websiteUrl": "https://crypto.iacr.org/2026",
+      "websiteUrl": "https://crypto.iacr.org/2027",
       "conferenceDate": "TBA",
       "place": "Santa Barbara, USA",
       "tags": [
@@ -41,7 +41,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-02-12T23:59:00-12:00",
+          "at": "2027-02-11T23:59:00-12:00",
           "timezone": "America/Los_Angeles"
         }
       ]
@@ -177,11 +177,11 @@
     },
     {
       "acronym": "PODC",
-      "year": 2026,
+      "year": 2027,
       "name": "ACM Symposium on Principles of Distributed Computing",
-      "websiteUrl": "https://www.podc.org/podc2026/",
+      "websiteUrl": "https://www.podc.org/podc2027/",
       "conferenceDate": "TBA",
-      "place": "Egham, England",
+      "place": "Reykjavik, Iceland",
       "tags": [
         "THEORY",
         "CNF",
@@ -192,7 +192,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-02-16T23:59:00-12:00",
+          "at": "2027-02-08T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -541,14 +541,7 @@
           "type": "paper",
           "cycle": "Round 3",
           "label": "Paper submission deadline",
-          "at": "2027-01-15T23:59:00-12:00",
-          "timezone": "AoE"
-        },
-        {
-          "type": "paper",
-          "cycle": "Round 4",
-          "label": "Paper submission deadline",
-          "at": "2027-04-15T23:59:00-12:00",
+          "at": "2027-02-15T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -578,11 +571,11 @@
     },
     {
       "acronym": "ESORICS",
-      "year": 2026,
+      "year": 2027,
       "name": "European Symposium on Research in Computer Security",
-      "websiteUrl": "https://sites.google.com/di.uniroma1.it/esorics2026/",
+      "websiteUrl": "https://www.esorics2027.org",
       "conferenceDate": "TBA",
-      "place": "Rome, Italy",
+      "place": "Vienna, Austria",
       "tags": [
         "PRACT",
         "CNF",
@@ -593,14 +586,14 @@
           "type": "paper",
           "cycle": "Round 1",
           "label": "Paper submission deadline",
-          "at": "2026-01-09T23:59:00-12:00",
+          "at": "2027-01-08T23:59:00-12:00",
           "timezone": "AoE"
         },
         {
           "type": "paper",
           "cycle": "Round 2",
           "label": "Paper submission deadline",
-          "at": "2026-04-21T23:59:00-12:00",
+          "at": "2027-04-20T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -720,11 +713,11 @@
     },
     {
       "acronym": "ICDCS",
-      "year": 2026,
+      "year": 2027,
       "name": "IEEE International Conference on Distributed Computing Systems",
-      "websiteUrl": "https://icdcs2026.icdcs.org",
+      "websiteUrl": "https://icdcs2027.icdcs.org",
       "conferenceDate": "TBA",
-      "place": "South Korea",
+      "place": "Melbourne, Australia",
       "tags": [
         "THEORY",
         "PRACT",
@@ -736,7 +729,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-14T23:59:00-12:00",
+          "at": "2027-01-13T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -924,11 +917,11 @@
     },
     {
       "acronym": "ARES",
-      "year": 2026,
+      "year": 2027,
       "name": "International Conference on Availability, Reliability and Security",
       "websiteUrl": "https://www.ares-conference.eu",
       "conferenceDate": "TBA",
-      "place": "Linköping, Sweden",
+      "place": "Venice, Italy",
       "tags": [
         "PRACT",
         "SOK",
@@ -940,7 +933,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-03-09T23:59:00-12:00",
+          "at": "2027-03-11T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -992,11 +985,11 @@
     },
     {
       "acronym": "ISIT",
-      "year": 2026,
+      "year": 2027,
       "name": "IEEE International Symposium on Information Theory",
-      "websiteUrl": "https://2026.ieee-isit.org",
+      "websiteUrl": "https://2027.ieee-isit.org",
       "conferenceDate": "TBA",
-      "place": "Guangzhou, China",
+      "place": "Sorrento, Italy",
       "tags": [
         "THEORY",
         "CNF",
@@ -1007,7 +1000,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-16T23:59:00-12:00",
+          "at": "2027-01-10T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -1036,11 +1029,11 @@
     },
     {
       "acronym": "SAC",
-      "year": 2026,
+      "year": 2027,
       "name": "Conference on Selected Areas in Cryptography",
-      "websiteUrl": "https://sacworkshop.org/SAC26/",
+      "websiteUrl": "https://sacworkshop.org/SAC27/",
       "conferenceDate": "TBA",
-      "place": "Ottawa, Ontario",
+      "place": "Victoria, British Columbia",
       "tags": [
         "THEORY",
         "PRACT",
@@ -1052,14 +1045,14 @@
           "type": "paper",
           "cycle": "Round 1",
           "label": "Paper submission deadline",
-          "at": "2026-02-02T23:59:00-12:00",
+          "at": "2027-02-08T23:59:00-12:00",
           "timezone": "AoE"
         },
         {
           "type": "paper",
           "cycle": "Round 2",
           "label": "Paper submission deadline",
-          "at": "2026-05-11T23:59:00-12:00",
+          "at": "2027-05-17T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -1082,6 +1075,29 @@
           "cycle": "",
           "label": "Paper submission deadline",
           "at": "2026-05-19T23:59:00-12:00",
+          "timezone": "AoE"
+        }
+      ]
+    },
+    {
+      "acronym": "PST",
+      "year": 2027,
+      "name": "International Conference on Privacy, Security, and Trust",
+      "websiteUrl": "https://pstnet.ca/pst2027/",
+      "conferenceDate": "TBA",
+      "place": "United Kingdom",
+      "tags": [
+        "PRACT",
+        "APPLIED",
+        "CNF",
+        "COREC"
+      ],
+      "events": [
+        {
+          "type": "paper",
+          "cycle": "",
+          "label": "Paper submission deadline",
+          "at": "2027-04-10T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -1241,11 +1257,11 @@
     },
     {
       "acronym": "AfricaCrypt",
-      "year": 2026,
+      "year": 2027,
       "name": "International Conference on Cryptology",
-      "websiteUrl": "https://www.africacrypt2026.tn",
+      "websiteUrl": "https://africacrypt2027.ci",
       "conferenceDate": "TBA",
-      "place": "Hammamet, Tunisia",
+      "place": "ABIDJAN, CÔTE D'IVOIRE",
       "tags": [
         "THEORY",
         "PRACT",
@@ -1257,7 +1273,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-03-01T23:59:00-12:00",
+          "at": "2027-01-15T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -1467,28 +1483,6 @@
       ]
     },
     {
-      "acronym": "APKC",
-      "year": 2026,
-      "name": "ACM ASIA Public-Key Cryptography Workshop",
-      "websiteUrl": "https://iseclab.ec.t.kanazawa-u.ac.jp/en/APKC2026.html",
-      "conferenceDate": "TBA",
-      "place": "Bangalore, India",
-      "tags": [
-        "THEORY",
-        "PRACT",
-        "WK"
-      ],
-      "events": [
-        {
-          "type": "paper",
-          "cycle": "",
-          "label": "Paper submission deadline",
-          "at": "2026-01-20T23:59:00-12:00",
-          "timezone": "AoE"
-        }
-      ]
-    },
-    {
       "acronym": "CPSIoTSec",
       "year": 2026,
       "name": "Workshop on CPS&IoT Security and Privacy",
@@ -1512,11 +1506,11 @@
     },
     {
       "acronym": "CPSS",
-      "year": 2026,
+      "year": 2027,
       "name": "ACM Cyber-Physical System Security Workshop",
-      "websiteUrl": "https://cpss26.github.io",
+      "websiteUrl": "https://cpss-workshop.github.io/2027/",
       "conferenceDate": "TBA",
-      "place": "Bangalore, India",
+      "place": "Macau, China",
       "tags": [
         "PRACT",
         "APPLIED",
@@ -1527,7 +1521,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-31T23:59:00-12:00",
+          "at": "2027-02-20T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -1842,11 +1836,11 @@
     },
     {
       "acronym": "RWMPC",
-      "year": 2026,
+      "year": 2027,
       "name": "Real World MPC",
-      "websiteUrl": "https://www.mpcalliance.org/rwmpc-2026",
+      "websiteUrl": "https://www.mpcalliance.org/real-world-mpc-2027",
       "conferenceDate": "TBA",
-      "place": "Taipei, Taiwan",
+      "place": "Seattle",
       "tags": [
         "PRACT",
         "APPLIED",
@@ -1857,7 +1851,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-31T23:59:00-12:00",
+          "at": "2027-02-01T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -2033,7 +2027,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-12-18T23:59:00-12:00",
+          "at": "2027-01-03T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -2159,12 +2153,12 @@
       ]
     },
     {
-      "acronym": "ECMLPKDD",
-      "year": 2026,
-      "name": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
-      "websiteUrl": "https://ecmlpkdd.org/2026/",
+      "acronym": "ECAI",
+      "year": 2027,
+      "name": "European Conference on Artificial Intelligence",
+      "websiteUrl": "https://ecai2027.org",
       "conferenceDate": "TBA",
-      "place": "Naples, Italy",
+      "place": "Athens, Greece",
       "tags": [
         "PRACT",
         "CNF",
@@ -2176,31 +2170,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-03-12T23:59:00-12:00",
-          "timezone": "AoE"
-        }
-      ]
-    },
-    {
-      "acronym": "ECMLPKDD (Industrial)",
-      "year": 2026,
-      "name": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
-      "websiteUrl": "https://ecmlpkdd.org/2026/",
-      "conferenceDate": "TBA",
-      "place": "Naples, Italy",
-      "tags": [
-        "PRACT",
-        "CNF",
-        "PPML",
-        "IND",
-        "COREA"
-      ],
-      "events": [
-        {
-          "type": "paper",
-          "cycle": "",
-          "label": "Paper submission deadline",
-          "at": "2026-04-26T23:59:00-12:00",
+          "at": "2027-04-30T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
@@ -2230,11 +2200,11 @@
     },
     {
       "acronym": "ICML",
-      "year": 2026,
+      "year": 2027,
       "name": "International Conference on Machine Learning",
-      "websiteUrl": "https://icml.cc/Conferences/2026",
+      "websiteUrl": "https://icml.cc/Conferences/2027",
       "conferenceDate": "TBA",
-      "place": "COEX Convention & Exhibition Center, Seoul Korea",
+      "place": "Rio de Janeiro, Brazil",
       "tags": [
         "PRACT",
         "POS",
@@ -2247,18 +2217,18 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-28T23:59:00-12:00",
+          "at": "2027-01-22T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
     },
     {
-      "acronym": "IJCAI-ECAI",
-      "year": 2026,
+      "acronym": "IJCAI",
+      "year": 2027,
       "name": "International Joint Conference on Artificial Intelligence",
-      "websiteUrl": "https://2026.ijcai.org",
+      "websiteUrl": "https://2027.ijcai.org",
       "conferenceDate": "TBA",
-      "place": "Bremen, Germany",
+      "place": "Kyoto, Japan",
       "tags": [
         "PRACT",
         "CNF",
@@ -2270,7 +2240,7 @@
           "type": "paper",
           "cycle": "",
           "label": "Paper submission deadline",
-          "at": "2026-01-19T23:59:00-12:00",
+          "at": "2027-01-11T23:59:00-12:00",
           "timezone": "AoE"
         }
       ]
