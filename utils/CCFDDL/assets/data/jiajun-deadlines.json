@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:28:17Z",
+  "generatedAt": "2026-12-24T23:16:56Z",
   "conferences": [
     {
       "acronym": "ASPLOS",
@@ -397,10 +397,35 @@
           "date": "2026-08-21"
         },
         {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact submission",
+          "date": "2026-08-31",
+          "timezone": "AoE"
+        },
+        {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact setup check ends",
+          "date": "2026-09-08"
+        },
+        {
           "type": "abstract",
           "cycle": "Fall",
           "at": "2026-09-17T23:59:59-12:00",
           "timezone": "AoE"
+        },
+        {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact badge decisions",
+          "date": "2026-09-21"
+        },
+        {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact archival due",
+          "date": "2026-09-23"
         },
         {
           "type": "revision_due",
@@ -568,6 +593,19 @@
           "date": "2026-06-04"
         },
         {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact submission",
+          "at": "2026-06-16T23:59:00-12:00",
+          "timezone": "23:59 AoE"
+        },
+        {
+          "type": "notification",
+          "cycle": "Spring",
+          "label": "Artifact notification",
+          "date": "2026-07-23"
+        },
+        {
           "type": "camera_ready",
           "cycle": "Spring",
           "label": "Final paper",
@@ -599,6 +637,19 @@
           "type": "notification",
           "cycle": "Fall",
           "date": "2026-12-08"
+        },
+        {
+          "type": "milestone",
+          "cycle": "Fall",
+          "label": "Artifact submission",
+          "at": "2026-12-17T23:59:00-12:00",
+          "timezone": "23:59 AoE"
+        },
+        {
+          "type": "notification",
+          "cycle": "Fall",
+          "label": "Artifact notification",
+          "date": "2027-01-21"
         },
         {
           "type": "camera_ready",
@@ -746,6 +797,12 @@
           "type": "notification",
           "label": "Artifact notification",
           "date": "2027-01-11"
+        },
+        {
+          "type": "camera_ready",
+          "label": "Camera ready",
+          "date": "2027-01-22",
+          "timezone": "AoE"
         }
       ],
       "conferenceStart": "2027-03-20",
@@ -1352,6 +1409,13 @@
           "date": "2026-07-23"
         },
         {
+          "type": "milestone",
+          "cycle": "Spring",
+          "label": "Artifact submission",
+          "at": "2026-08-07T23:59:00-07:00",
+          "timezone": "11:59pm US PDT"
+        },
+        {
           "type": "abstract",
           "cycle": "Fall",
           "at": "2026-09-10T23:59:00-04:00",
@@ -1371,6 +1435,12 @@
           "timezone": "11:59pm US EDT"
         },
         {
+          "type": "notification",
+          "cycle": "Spring",
+          "label": "Artifact notification",
+          "date": "2026-10-13"
+        },
+        {
           "type": "camera_ready",
           "cycle": "Spring",
           "label": "Final paper",
@@ -1380,6 +1450,19 @@
           "type": "notification",
           "cycle": "Fall",
           "date": "2026-12-08"
+        },
+        {
+          "type": "milestone",
+          "cycle": "Fall",
+          "label": "Artifact submission",
+          "date": "2026-12-18",
+          "timezone": "11:59pm US PST"
+        },
+        {
+          "type": "notification",
+          "cycle": "Fall",
+          "label": "Artifact notification",
+          "date": "2027-02-19"
         },
         {
           "type": "camera_ready",
@@ -2178,6 +2261,99 @@
       ],
       "conferenceStart": "2026-09-29",
       "conferenceEnd": "2026-10-02"
+    },
+    {
+      "acronym": "SPAA",
+      "year": 2026,
+      "events": [
+        {
+          "type": "abstract",
+          "at": "2026-02-20T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "paper",
+          "at": "2026-02-27T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "rebuttal",
+          "label": "Rebuttal period",
+          "date": "2026-04-27",
+          "endDate": "2026-05-01",
+          "timezone": "AoE"
+        },
+        {
+          "type": "notification",
+          "date": "2026-05-15"
+        },
+        {
+          "type": "camera_ready",
+          "label": "Camera ready",
+          "date": "2026-06-05",
+          "timezone": "AoE"
+        }
+      ],
+      "conferenceStart": "2026-07-06",
+      "conferenceEnd": "2026-07-10"
+    },
+    {
+      "acronym": "SPAA",
+      "year": 2027,
+      "events": [
+        {
+          "type": "abstract",
+          "cycle": "Cycle 1",
+          "at": "2026-09-18T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "paper",
+          "cycle": "Cycle 1",
+          "at": "2026-09-25T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "rebuttal",
+          "cycle": "Cycle 1",
+          "label": "Rebuttal period",
+          "date": "2026-11-16",
+          "endDate": "2026-11-18",
+          "timezone": "AoE"
+        },
+        {
+          "type": "notification",
+          "cycle": "Cycle 1",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "abstract",
+          "cycle": "Cycle 2",
+          "at": "2027-01-22T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "paper",
+          "cycle": "Cycle 2",
+          "at": "2027-01-29T23:59:59-12:00",
+          "timezone": "AoE"
+        },
+        {
+          "type": "rebuttal",
+          "cycle": "Cycle 2",
+          "label": "Rebuttal period",
+          "date": "2027-03-22",
+          "endDate": "2027-03-24",
+          "timezone": "AoE"
+        },
+        {
+          "type": "notification",
+          "cycle": "Cycle 2",
+          "date": "2027-04-10"
+        }
+      ],
+      "conferenceStart": "2027-06-05",
+      "conferenceEnd": "2027-06-11"
     },
     {
       "acronym": "VLDB",
