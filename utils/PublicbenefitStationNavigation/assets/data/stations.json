@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:15:43Z",
-  "total": 75,
+  "generatedAt": "2026-12-28T06:29:20Z",
+  "total": 76,
   "stations": [
     {
       "id": "agentrouter.org",
@@ -48,7 +48,7 @@
         "拉取模型列表可能失败。取不到就从站点的模型列表里复制原始字符串手填，大小写和连字符别自己改。",
         "每日签到需要重新登录一次，可领 25 额度。"
       ],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:58Z",
       "healthStatus": "available"
     },
     {
@@ -85,7 +85,7 @@
       "notes": [
         "当前开放中，注册赠送200刀，所有模型价格0.00001/1M，令牌分组请选择 free；grok 为自建号池且已下架生图模型，gpt 为自建号池加其他 key 且不支持生图，claude 为 gpt 模型映射，ds4 为 zen 测试用不建议使用。"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -121,7 +121,7 @@
       "notes": [
         "接口地址为 https://openminds.one/v1；会话上下文上限 32 万 token，站内提供 Codex 自动压缩教程。"
       ],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -157,7 +157,7 @@
       "notes": [
         "注册送10刀，邀请1个人送10刀，每天签到送2刀；可用 Claude、GPT、OpenAI、Anthropic 和 gpt-image-2 生图，QQ讨论群：1040758372。"
       ],
-      "checkedAt": "2026-12-27T22:15:20Z",
+      "checkedAt": "2026-12-28T06:28:58Z",
       "healthStatus": "available"
     },
     {
@@ -190,7 +190,7 @@
         "支持 Linux.do / Telegram 登录"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -223,7 +223,7 @@
         "每天签到送 $100 额度"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -256,7 +256,7 @@
       "notes": [
         "登录送35硬币，大概可以用150次，有 DeepSeek。"
       ],
-      "checkedAt": "2026-12-27T22:15:18Z",
+      "checkedAt": "2026-12-28T06:28:56Z",
       "healthStatus": "available"
     },
     {
@@ -288,7 +288,7 @@
         "需邮箱验证和人机验证"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -320,7 +320,7 @@
       "notes": [
         "BlazeAPI 免费计划每天1000次请求，每分钟20次，支持 SSE 流式；模型包含 Kimi K2.5、MiniMax、DeepSeek R1、Gemma4、Grok、Qwen3.5/Qwen3.6 等，部分模型支持 vision、image gen、tools。"
       ],
-      "checkedAt": "2026-12-27T22:15:17Z",
+      "checkedAt": "2026-12-28T06:28:55Z",
       "healthStatus": "available"
     },
     {
@@ -352,7 +352,7 @@
       "notes": [
         "【0526新增】每周送70刀额度，有 Claude，签到奖励比较多，注意需要绑定手机。"
       ],
-      "checkedAt": "2026-12-27T22:15:17Z",
+      "checkedAt": "2026-12-28T06:28:55Z",
       "healthStatus": "available"
     },
     {
@@ -384,7 +384,7 @@
         "爽到爆，不过不支持并发"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "responding"
     },
     {
@@ -416,7 +416,7 @@
       "notes": [
         "ModelScope 官方模型社区，支持筛选 API-Inference 模型，可用于开源模型体验和免费推理调用。"
       ],
-      "checkedAt": "2026-12-27T22:15:18Z",
+      "checkedAt": "2026-12-28T06:28:57Z",
       "healthStatus": "available"
     },
     {
@@ -446,7 +446,7 @@
         "不算纯公益站，有充值入口介意勿入"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -475,7 +475,7 @@
       "notes": [
         "NVIDIA 官方 API Catalog / NIM 入口，开发者可用于模型体验、原型测试和 API 调用。"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -505,7 +505,7 @@
       "notes": [
         "OpenRouter 免费模型集合，支持模型 ID 的 :free 变体，也可以使用 openrouter/free 路由。"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -533,7 +533,7 @@
       "notes": [
         "来源页面标记为暂停或失效，仍以本次连通性检测为准"
       ],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -562,7 +562,7 @@
       "notes": [
         "OpenCode 的 Zen 免费模型通道，可通过 Zen API 查看可用模型，适合编码代理临时测试。"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -587,7 +587,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -613,7 +613,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -638,7 +638,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -665,7 +665,7 @@
         "不算纯公益站，倍率看算力价格，目前最高0.1倍"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:25Z",
+      "checkedAt": "2026-12-28T06:29:01Z",
       "healthStatus": "available"
     },
     {
@@ -690,7 +690,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -717,7 +717,7 @@
         "新站速冲！每天不定时开放注册！随缘"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:23Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -742,7 +742,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:23Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -767,7 +767,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -792,7 +792,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:22Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -826,7 +826,7 @@
         "已经领取到了50刀。",
         "试用额度找群主领50刀；GPT 当前倍率0.065，截图中包含 plus 满血号池、GPT Image 2、CC-Kiro、CC-反重力 opus4.6，以及暂不可用的 CC-Google Vertex 渠道。"
       ],
-      "checkedAt": "2026-12-27T22:15:17Z",
+      "checkedAt": "2026-12-28T06:28:55Z",
       "healthStatus": "available"
     },
     {
@@ -857,7 +857,7 @@
       "notes": [
         "NexaHub AI 免费订阅额度为每日30刀、总计120刀；充值比例1:15，Codex 余额计费分组0.8倍，免费订阅分组1倍。"
       ],
-      "checkedAt": "2026-12-27T22:15:19Z",
+      "checkedAt": "2026-12-28T06:28:56Z",
       "healthStatus": "available"
     },
     {
@@ -887,7 +887,7 @@
       "notes": [
         "站点不算传统公益站，小叶币只可通过注册、签到、不定时群内兑换码或找群主获取；部分模型可能有速率限制或不可用，模型列表建议用 OpenAI 协议接口自行获取。"
       ],
-      "checkedAt": "2026-12-27T22:15:20Z",
+      "checkedAt": "2026-12-28T06:28:57Z",
       "healthStatus": "available"
     },
     {
@@ -916,7 +916,7 @@
       "notes": [
         "注册送2刀，找群主再拿2刀，特价分组0.06；综合相当于60刀。"
       ],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -944,7 +944,7 @@
       "notes": [
         "注册80刀，签到40刀，目前只有 image2、GLM5.1、gork4.2。"
       ],
-      "checkedAt": "2026-12-27T22:15:19Z",
+      "checkedAt": "2026-12-28T06:28:57Z",
       "healthStatus": "available"
     },
     {
@@ -971,7 +971,7 @@
       "notes": [
         "来源页面标记为暂停或失效，仍以本次连通性检测为准"
       ],
-      "checkedAt": "2026-12-27T22:15:23Z",
+      "checkedAt": "2026-12-28T06:29:00Z",
       "healthStatus": "available"
     },
     {
@@ -999,7 +999,7 @@
       "notes": [
         "这个登录送4刀，但是倍率是0.001，等于4000刀。"
       ],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:58Z",
       "healthStatus": "available"
     },
     {
@@ -1028,7 +1028,7 @@
       "notes": [
         "无限额度，有很多国模。"
       ],
-      "checkedAt": "2026-12-27T22:15:20Z",
+      "checkedAt": "2026-12-28T06:28:58Z",
       "healthStatus": "available"
     },
     {
@@ -1055,7 +1055,7 @@
       "notes": [
         "注册250刀，模型质量可能比较低。"
       ],
-      "checkedAt": "2026-12-27T22:15:18Z",
+      "checkedAt": "2026-12-28T06:28:56Z",
       "healthStatus": "responding"
     },
     {
@@ -1082,7 +1082,7 @@
         "我没注册成功，具体的不太清楚"
       ],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:25Z",
+      "checkedAt": "2026-12-28T06:29:02Z",
       "healthStatus": "available"
     },
     {
@@ -1107,7 +1107,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:21Z",
+      "checkedAt": "2026-12-28T06:28:59Z",
       "healthStatus": "available"
     },
     {
@@ -1133,7 +1133,7 @@
       ],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1156,7 +1156,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "responding"
     },
     {
@@ -1179,7 +1179,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -1202,7 +1202,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -1225,7 +1225,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "responding"
     },
     {
@@ -1248,7 +1248,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:16Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -1271,7 +1271,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1294,7 +1294,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -1317,7 +1317,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:17Z",
+      "checkedAt": "2026-12-28T06:28:55Z",
       "healthStatus": "available"
     },
     {
@@ -1340,7 +1340,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1363,7 +1363,7 @@
       "notes": [
         "来源页面状态：expired"
       ],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
       "healthStatus": "available"
     },
     {
@@ -1384,7 +1384,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1405,7 +1405,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:18Z",
+      "checkedAt": "2026-12-28T06:28:58Z",
       "healthStatus": "available"
     },
     {
@@ -1426,7 +1426,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1447,7 +1447,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1468,7 +1468,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1489,7 +1489,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1510,7 +1510,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1531,7 +1531,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1552,7 +1552,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1573,7 +1573,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1594,7 +1594,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1615,7 +1615,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1636,7 +1636,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1657,7 +1657,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1678,7 +1678,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1699,7 +1699,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1720,7 +1720,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1741,7 +1741,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "responding"
     },
     {
@@ -1762,7 +1762,28 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:15Z",
+      "checkedAt": "2026-12-28T06:28:54Z",
+      "healthStatus": "available"
+    },
+    {
+      "id": "ccwu.cc",
+      "name": "哈吉喵AI",
+      "domain": "hajimiaoai.ccwu.cc",
+      "url": "https://hajimiaoai.ccwu.cc/",
+      "summary": "",
+      "category": "公益站",
+      "registrationStatus": "unknown",
+      "updatedAt": "2026-12-28",
+      "sourceIds": [
+        "baipiao"
+      ],
+      "recommended": false,
+      "tags": [],
+      "models": [],
+      "benefits": [],
+      "requirements": [],
+      "notes": [],
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1783,7 +1804,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "responding"
     },
     {
@@ -1804,7 +1825,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1825,7 +1846,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1846,7 +1867,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:13Z",
+      "checkedAt": "2026-12-28T06:28:52Z",
       "healthStatus": "available"
     },
     {
@@ -1867,7 +1888,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:55Z",
       "healthStatus": "available"
     },
     {
@@ -1888,7 +1909,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "available"
     },
     {
@@ -1909,7 +1930,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:14Z",
+      "checkedAt": "2026-12-28T06:28:53Z",
       "healthStatus": "available"
     },
     {
@@ -1930,7 +1951,7 @@
       "benefits": [],
       "requirements": [],
       "notes": [],
-      "checkedAt": "2026-12-27T22:15:12Z",
+      "checkedAt": "2026-12-28T06:28:51Z",
       "healthStatus": "responding"
     }
   ]
